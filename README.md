@@ -24,7 +24,7 @@
   <a href="mailto:gerawerkzewudu2121@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <a href="https://github.com/gerawerk/gerawerk/blob/main/Gerawork_Zewudu_Resume.pdf">
+  <a href="https://drive.google.com/file/d/1cC87CfyCYMep82FTjL3P1cb0jGuOC98I/view?usp=sharing">
     <img src="https://img.shields.io/badge/Resume-10B981?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
   </a>
 </p>
