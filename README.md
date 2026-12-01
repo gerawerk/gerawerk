@@ -43,11 +43,35 @@ I'm **Gerawork Zewudu**, a Full-Stack Software Engineer passionate about buildin
 
 ## 🛠️ Tech Stack
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,js,ts,nextjs,vue,react,nodejs,express,mongodb,mysql,postgres,redis,aws,docker,kubernetes,terraform,nginx,linux,git&perline=10" alt="Tech Stack" />
-  </a>
-</p>
+**🔣 Languages**
+<br />
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=java,js,ts,python,html,css,bash" alt="Languages" />
+</a>
+
+**⚙️ Backend & Databases**
+<br />
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,express,mongodb,postgres,mysql,redis" alt="Backend & Databases" />
+</a>
+
+**🖼️ Frontend**
+<br />
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=nextjs,vue,react,tailwind" alt="Frontend" />
+</a>
+
+**☁️ Cloud, DevOps & Infrastructure**
+<br />
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,nginx,linux,githubactions" alt="Cloud, DevOps & Infrastructure" />
+</a>
+
+**🔧 Tools & Core**
+<br />
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode" alt="Tools & Core" />
+</a>
 
 ---
 
@@ -64,7 +88,13 @@ I'm **Gerawork Zewudu**, a Full-Stack Software Engineer passionate about buildin
 <br />
 
 <div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=gerawerk&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
   <img src="https://streak-stats.demolab.com?user=gerawerk&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+<br />
+
+<div align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gerawerk&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
